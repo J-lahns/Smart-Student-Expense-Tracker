@@ -1,0 +1,12 @@
+Food 500
+Electricity Token 500
+water 470 470
+weed 1000
+Transport 200 200
+rent 8500
+Garbage  100
+food 3000
+transport 2000
+rent 8500
+weed 1000
+garbage 100 6

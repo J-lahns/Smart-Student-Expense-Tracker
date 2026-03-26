@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1774528231 source:c:\users\junio\onedrive\desktop\smart student expense tracker\expense.cpp
+	"Expense.h"
+
+1774528201 c:\users\junio\onedrive\desktop\smart student expense tracker\expense.h
+	<iostream>
+
+1774509845 source:c:\users\junio\onedrive\desktop\smart student expense tracker\user.cpp
+	"User.h"
+
+1774509778 c:\users\junio\onedrive\desktop\smart student expense tracker\user.h
+	<iostream>
+
+1774528264 source:c:\users\junio\onedrive\desktop\smart student expense tracker\main.cpp
+	<iostream>
+	<fstream>
+	<limits>
+	"Expense.h"
+	"User.h"
+
